@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "role": "Senior Frontend Developer",
+        "company": "TechNova Inc.",
+        "year": "2024"
+    },
+    {
+        "id": 2,
+        "role": "Full Stack Developer",
+        "company": "DigitalCraft Studio",
+        "year": "2023"
+    },
+    {
+        "id": 3,
+        "role": "UI/UX Engineer",
+        "company": "InnovateLab",
+        "year": "2023"
+    },
+    {
+        "id": 4,
+        "role": "Graphic Designer",
+        "company": "SummitWorks",
+        "year": "2024"
+    },
+    {
+        "id": 5,
+        "role": "UX/UI Designer",
+        "company": "UrbanFlow Lab",
+        "year": "2022"
+    }
+]

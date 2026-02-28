@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "quote": "When working with Iogra we had a great pleasure, her ideas were amazing",
+        "name": "Elena Matsuura",
+        "role": "Finance Lead",
+        "company": "Zentricon",
+        "hasLogo": false
+    },
+    {
+        "id": 2,
+        "quote": "What impressed me most was her ability to think beyond code. She was deeply involved in UX decisions and helped us identify user pain points we hadn't noticed before. Post-launch, our support tickets dropped!",
+        "name": "Elena Matsuura",
+        "role": "Finance Lead",
+        "company": "Zentricon",
+        "hasLogo": true,
+        "logoText": "Google"
+    },
+    {
+        "id": 3,
+        "quote": "When working with Iogra we had a great pleasure, her ideas were amazing",
+        "name": "Elena Matsuura",
+        "role": "Finance Lead",
+        "company": "Zentricon",
+        "hasLogo": false
+    },
+    {
+        "id": 4,
+        "quote": "When working with Iogra we had a great pleasure, her ideas were amazing",
+        "name": "Elena Matsuura",
+        "role": "Finance Lead",
+        "company": "Zentricon",
+        "hasLogo": false
+    },
+    {
+        "id": 5,
+        "quote": "When working with Iogra we had a great pleasure, her ideas were amazing",
+        "name": "Elena Matsuura",
+        "role": "Finance Lead",
+        "company": "Zentricon",
+        "hasLogo": false
+    },
+    {
+        "id": 6,
+        "quote": "When working with Iogra we had a great pleasure, her ideas were amazing",
+        "name": "Elena Matsuura",
+        "role": "Finance Lead",
+        "company": "Zentricon",
+        "hasLogo": false
+    }
+]

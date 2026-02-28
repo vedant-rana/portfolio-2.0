@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "title": "FinFlow Dashboard",
+        "description": "A comprehensive financial dashboard with real-time analytics, portfolio tracking, and automated reporting features.",
+        "image": "/projects/project1.jpg",
+        "tags": [
+            "Development",
+            "Dashboard"
+        ],
+        "link": "#"
+    },
+    {
+        "id": 2,
+        "title": "MediCare Platform",
+        "description": "Healthcare management platform connecting patients with providers through seamless digital experiences.",
+        "image": "/projects/project2.jpg",
+        "tags": [
+            "Development",
+            "Branding"
+        ],
+        "link": "#"
+    },
+    {
+        "id": 3,
+        "title": "EcoTrack App",
+        "description": "Sustainability tracking application helping businesses monitor and reduce their carbon footprint.",
+        "image": "/projects/project3.jpg",
+        "tags": [
+            "Mobile",
+            "UI/UX"
+        ],
+        "link": "#"
+    },
+    {
+        "id": 4,
+        "title": "CloudSync Pro",
+        "description": "Enterprise cloud synchronization tool with end-to-end encryption and real-time collaboration.",
+        "image": "/projects/project4.jpg",
+        "tags": [
+            "Development",
+            "Cloud"
+        ],
+        "link": "#"
+    }
+]

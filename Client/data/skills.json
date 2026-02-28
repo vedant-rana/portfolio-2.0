@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Web Development",
+        "description": "Build fast, scalable, and modern web apps tailored for performance and impact.",
+        "icon": "HiCode"
+    },
+    {
+        "id": 2,
+        "title": "Cross-Platform Development",
+        "description": "Create seamless experiences across web, mobile, and desktop with one codebase.",
+        "icon": "HiDeviceMobile"
+    },
+    {
+        "id": 3,
+        "title": "UI/UX Design",
+        "description": "Design intuitive, conversion-driven interfaces that users love to interact with.",
+        "icon": "HiCursorClick"
+    }
+]
