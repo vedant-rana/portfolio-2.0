@@ -4,7 +4,7 @@ import Hero from "@/sections/Hero";
 import Services from "@/sections/Services";
 import Stats from "@/sections/Stats";
 import Projects from "@/sections/Projects";
-import Experience from "@/sections/Experience";
+import ExperienceSection from "@/sections/ExperienceSection";
 import TechStack from "@/sections/TechStack";
 import Testimonials from "@/sections/Testimonials";
 import FAQ from "@/sections/FAQ";
@@ -18,7 +18,7 @@ export default function Home() {
       <Services />
       <Stats />
       <Projects />
-      <Experience />
+      <ExperienceSection />
       <TechStack />
       <Testimonials />
       <FAQ />
