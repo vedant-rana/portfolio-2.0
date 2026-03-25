@@ -1,126 +1,77 @@
-import {
-    HiServer,
-    HiCode,
-    HiDatabase,
-    HiCloudUpload,
-    HiCube,
-    HiAdjustments,
-} from "react-icons/hi";
-
-import { FaReact, FaDocker, FaLinux, FaGitAlt } from "react-icons/fa";
-
-import {
-    SiDotnet,
-    SiNextdotjs,
-    SiJavascript,
-    SiTailwindcss,
-    SiPostgresql,
-    SiMicrosoftsqlserver,
-    SiGitlab,
-    SiKubernetes,
-    SiNginx,
-    SiPostman,
-    SiVisualstudiocode,
-    SiVisualstudio,
-    SiJira,
-} from "react-icons/si";
-
-import {
-    TbApi,
-    TbDatabase,
-    TbHierarchy2,
-    TbKey,
-    TbDeviceMobile,
-    TbPlug,
-    TbGauge,
-    TbBinaryTree,
-    TbLayers,
-    TbCube,
-    TbBug,
-    TbBolt,
-} from "react-icons/tb";
-
-export const skillStats = [
-    { value: "15+", label: "Technologies" },
-    { value: "Backend", label: "Focused Engineer" },
-    { value: "20+", label: "REST APIs Built" },
-    { value: "CI/CD", label: "& DevOps Experience" },
-];
-
 export const skillCategories = [
-    {
-        category: "Backend Engineering",
-        icon: HiServer,
-        items: [
-            { name: ".NET Core", icon: SiDotnet },
-            { name: "ASP.NET Core", icon: SiDotnet },
-            { name: "REST APIs", icon: TbApi },
-            { name: "Entity Framework Core", icon: TbDatabase },
-            { name: "Microservices", icon: TbHierarchy2 },
-            { name: "JWT Authentication", icon: TbKey },
-        ],
-    },
-    {
-        category: "Frontend Development",
-        icon: HiCode,
-        items: [
-            { name: "React", icon: FaReact },
-            { name: "Next.js", icon: SiNextdotjs },
-            { name: "JavaScript", icon: SiJavascript },
-            { name: "Tailwind CSS", icon: SiTailwindcss },
-            { name: "Responsive UI", icon: TbDeviceMobile },
-            { name: "API Integration", icon: TbPlug },
-        ],
-    },
-    {
-        category: "Databases",
-        icon: HiDatabase,
-        items: [
-            { name: "PostgreSQL", icon: SiPostgresql },
-            { name: "SQL Server", icon: SiMicrosoftsqlserver },
-            { name: "Database Design", icon: TbDatabase },
-            { name: "Query Optimization", icon: TbGauge },
-            { name: "Indexing", icon: TbBinaryTree },
-        ],
-    },
-    {
-        category: "DevOps & Deployment",
-        icon: HiCloudUpload,
-        items: [
-            { name: "Docker", icon: FaDocker },
-            { name: "GitLab CI/CD", icon: SiGitlab },
-            { name: "Kubernetes (Learning)", icon: SiKubernetes },
-            { name: "Nginx", icon: SiNginx },
-            { name: "Linux Deployment", icon: FaLinux },
-        ],
-    },
-    {
-        category: "Architecture & Practices",
-        icon: HiCube,
-        items: [
-            { name: "REST API Design", icon: TbApi },
-            { name: "Clean Architecture", icon: TbLayers },
-            { name: "SOLID Principles", icon: TbCube },
-            { name: "System Debugging", icon: TbBug },
-            { name: "Code Optimization", icon: TbBolt },
-        ],
-    },
-    {
-        category: "Tools & Workflow",
-        icon: HiAdjustments,
-        items: [
-            { name: "Git", icon: FaGitAlt },
-            { name: "Postman", icon: SiPostman },
-            { name: "VS Code", icon: SiVisualstudiocode },
-            { name: "Visual Studio", icon: SiVisualstudio },
-            { name: "Agile / Jira", icon: SiJira },
-        ],
-    },
+  {
+    category: "Backend Engineering",
+    icon: "ec2",
+    items: [
+      { name: ".NET Core", icon: "net" },
+      { name: "ASP.NET Core", icon: "net" },
+      { name: "REST APIs", icon: "swagger" }, 
+      { name: "Entity Framework Core", icon: "net" },
+      { name: "Microservices", icon: "docker" },
+      { name: "JWT Authentication", icon: "auth0" },
+    ],
+  },
+  {
+    category: "Frontend Development",
+    icon: "vsphere",
+    items: [
+      { name: "React", icon: "react" },
+      { name: "Next.js", icon: "nextjs2" },
+      { name: "JavaScript", icon: "js" },
+      { name: "Tailwind CSS", icon: "tailwindcss" },
+      { name: "Responsive UI", icon: "css3" },
+      { name: "API Integration", icon: "postman" },
+    ],
+  },
+  {
+    category: "Databases",
+    icon: "dbrx",
+    items: [
+      { name: "PostgreSQL", icon: "postgresql" },
+      { name: "SQL Server", icon: "microsoft" },
+      { name: "Database Design", icon: "baaiai" },
+      { name: "Query Optimization", icon: "postgresql" },
+      { name: "Indexing", icon: "postgresql" },
+    ],
+  },
+  {
+    category: "DevOps & Deployment",
+    icon: "docker",
+    items: [
+      { name: "Docker", icon: "docker" },
+      { name: "GitLab CI/CD", icon: "gitlab" },
+      { name: "Kubernetes (Learning)", icon: "kubernetes" },
+      { name: "Nginx", icon: "nginx" },
+      { name: "Linux Deployment", icon: "linux" },
+    ],
+  },
+  {
+    category: "Architecture & Practices",
+    icon: "serverless",
+    items: [
+      { name: "REST API Design", icon: "swagger" },
+      { name: "Clean Architecture", icon: "bedrock" },
+      { name: "SOLID Principles", icon: "airtable" },
+      { name: "System Debugging", icon: "sentry" },
+      { name: "Code Optimization", icon: "webpack" },
+    ],
+  },
+  {
+    category: "Tools & Workflow",
+    icon: "git",
+    items: [
+      { name: "Git", icon: "git" },
+      { name: "Postman", icon: "postman" },
+      { name: "VS Code", icon: "vscode" },
+      { name: "Visual Studio", icon: "visualstudio" },
+      { name: "Agile / Jira", icon: "jira" },
+    ],
+  },
 ];
 
 export const exploringItems = [
-    { name: "Kubernetes", icon: SiKubernetes },
-    { name: "System Design", icon: TbHierarchy2 },
-    { name: "AI / ML Basics", icon: TbBolt },
-    { name: "High-Performance Backend Architecture", icon: HiServer },
+  { name: "Kubernetes", icon: "kubernetes" },
+  { name: "System Design", icon: "airtable" },
+  { name: "AI / ML Basics", icon: "tensorflow" },
+  { name: "High-Performance Backend Architecture", icon: "analytics" },
 ];

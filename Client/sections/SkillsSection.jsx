@@ -2,10 +2,9 @@
 
 import { motion } from "framer-motion";
 import SectionWrapper from "@/components/SectionWrapper";
-import SkillsStats from "@/components/SkillsStats";
 import SkillCategoryCard from "@/components/SkillCategoryCard";
 import SkillBadge from "@/components/SkillBadge";
-import { skillStats, skillCategories, exploringItems } from "@/data/skillsData";
+import { skillCategories, exploringItems } from "@/data/skillsData";
 import { HiSparkles } from "react-icons/hi";
 
 export default function SkillsSection() {
@@ -17,10 +16,7 @@ export default function SkillsSection() {
                 and modern web applications.
             </p>
 
-            {/* Part 1 — Stats Overview */}
-            <SkillsStats stats={skillStats} />
-
-            {/* Part 2 — Category Cards */}
+            {/* Category Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
                 {skillCategories.map((cat, index) => (
                     <SkillCategoryCard
@@ -31,7 +27,7 @@ export default function SkillsSection() {
                 ))}
             </div>
 
-            {/* Part 3 — Currently Exploring */}
+            {/* Currently Exploring */}
             <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -55,9 +51,6 @@ export default function SkillsSection() {
                             transition={{
                                 duration: 0.4,
                                 delay: index * 0.1,
-                            }}
-                            animate={{
-                                y: [0, -6, 0],
                             }}
                             style={{
                                 animation: `float ${3 + index * 0.5}s ease-in-out infinite`,

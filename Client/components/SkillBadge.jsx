@@ -1,10 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
+import StackIcon from "tech-stack-icons";
 
 export default function SkillBadge({
     children,
-    icon: Icon,
+    icon,
     className = "",
     animated = false,
 }) {
@@ -16,10 +17,10 @@ export default function SkillBadge({
                 animated ? "animate-glow-pulse" : ""
             } ${className}`}
         >
-            {Icon && (
-                <Icon
-                    size={14}
-                    className="flex-shrink-0 transition-transform duration-300 group-hover/badge:rotate-12"
+            {icon && (
+                <StackIcon
+                    name={icon}
+                    className="w-3.5 h-3.5 flex-shrink-0 transition-transform duration-300 group-hover/badge:rotate-12"
                 />
             )}
             {children}
